@@ -1,0 +1,16 @@
+   # 1C temporary files
+   *.tmp
+   *.log
+   *.lock
+   
+   # Windows
+   Thumbs.db
+   Desktop.ini
+   
+   # Backup files
+   *.bak
+   *.backup
+   
+   # Large binary files (если есть)
+   *.cf
+   *.dt
